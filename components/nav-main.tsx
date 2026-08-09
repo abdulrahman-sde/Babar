@@ -8,8 +8,8 @@ import {
   SidebarMenuItem,
 } from "@/components/ui/sidebar";
 import { cn } from "@/lib/utils";
+import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Link } from "reicon-react";
 
 export type NavItem = {
   title: string;
