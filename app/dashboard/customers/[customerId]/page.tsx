@@ -69,7 +69,16 @@ export default function CustomerDetailPage({
         <StatCard label="Total orders" value={String(stats.orderCount)} hint="All orders placed" icon={<Store />} />
         <StatCard label="Total spent" value={formatPKR(stats.totalSpent)} hint="Sum of all orders" />
         <StatCard label="Paid" value={formatPKR(stats.paid)} hint="Cash and payments received" icon={<Banknote />} />
-        <StatCard label="Money to receive" value={formatPKR(stats.balance)} hint="Outstanding balance" icon={<Phone />} />
+        <StatCard
+          label="Money to receive"
+          value={formatPKR(Math.max(0, stats.balance))}
+          hint={
+            stats.balance < 0
+              ? `Holding ${formatPKR(-stats.balance)} as advance`
+              : "Outstanding balance"
+          }
+          icon={<Phone />}
+        />
       </div>
 
       <div className="flex flex-col gap-4 px-4 lg:px-6">

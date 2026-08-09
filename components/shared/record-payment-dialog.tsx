@@ -72,7 +72,9 @@ export function RecordPaymentDialog({
           <DialogTitle>Record payment</DialogTitle>
           <DialogDescription>
             {selectedCustomer
-              ? `Payment from ${selectedCustomer.name}. Outstanding: ${formatPKR(balance)}`
+              ? balance > 0
+                ? `Payment from ${selectedCustomer.name}. Outstanding: ${formatPKR(balance)}`
+                : `Payment from ${selectedCustomer.name}. Customer has ${formatPKR(-balance)} in advance.`
               : "Payment received from a customer against their balance."}
           </DialogDescription>
         </DialogHeader>

@@ -240,7 +240,11 @@ function CustomerRow({
               : "text-muted-foreground"
           }
         >
-          {formatPKR(stats.balance)}
+          {stats.balance > 0
+            ? formatPKR(stats.balance)
+            : stats.balance < 0
+              ? `${formatPKR(-stats.balance)} advance`
+              : formatPKR(0)}
         </span>
       </TableCell>
       <TableCell className="text-muted-foreground">

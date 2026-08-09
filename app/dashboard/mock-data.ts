@@ -70,7 +70,7 @@ export const initialOrders: Order[] = [
     subtotal: 34500,
     total: 34000,
     receivedAmount: 25000,
-    status: "partial",
+    status: "paid",
     createdAt: "2026-08-08T09:45:00.000Z",
   },
   {
@@ -196,15 +196,7 @@ export const initialTransactions: Transaction[] = [
   { id: "t9", customerId: "c2", type: "order", orderId: "SH-992", amount: 31150, createdAt: "2026-07-31T10:30:00.000Z" },
   { id: "t10", customerId: "c3", type: "order", orderId: "SH-991", amount: 30000, createdAt: "2026-07-30T12:20:00.000Z" },
   { id: "t11", customerId: "c4", type: "order", orderId: "SH-990", amount: 19500, createdAt: "2026-07-29T09:00:00.000Z" },
-  { id: "t12", customerId: "c1", type: "payment", amount: 31000, createdAt: "2026-08-08T12:00:00.000Z" },
-  { id: "t13", customerId: "c2", type: "payment", amount: 15000, createdAt: "2026-08-07T15:30:00.000Z" },
-  { id: "t14", customerId: "c3", type: "payment", amount: 47000, createdAt: "2026-08-07T10:00:00.000Z" },
-  { id: "t15", customerId: "c5", type: "payment", amount: 16000, createdAt: "2026-08-05T13:00:00.000Z" },
-  { id: "t16", customerId: "c6", type: "payment", amount: 68000, createdAt: "2026-08-04T11:30:00.000Z" },
-  { id: "t17", customerId: "c8", type: "payment", amount: 54000, createdAt: "2026-08-02T12:30:00.000Z" },
-  { id: "t18", customerId: "c1", type: "payment", amount: 58000, createdAt: "2026-08-01T15:00:00.000Z" },
-  { id: "t19", customerId: "c2", type: "payment", amount: 31150, createdAt: "2026-07-31T11:00:00.000Z" },
-  { id: "t20", customerId: "c4", type: "payment", amount: 19500, createdAt: "2026-07-29T11:00:00.000Z" },
+  { id: "t12", customerId: "c2", type: "payment", amount: 9000, createdAt: "2026-08-09T09:00:00.000Z" },
 ]
 
 export const itemCategories = [
