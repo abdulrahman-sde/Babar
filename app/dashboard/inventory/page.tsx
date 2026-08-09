@@ -123,7 +123,6 @@ export default function InventoryPage() {
       <PageHeader
         title="Inventory"
         description="Items in stock, pricing and reorder levels."
-        breadcrumb={["Dashboard", "Inventory"]}
         actions={
           <Button onClick={() => openDrawer("new")}>
             <Add />

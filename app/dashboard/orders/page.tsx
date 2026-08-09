@@ -58,7 +58,6 @@ export default function OrdersPage() {
       <PageHeader
         title="Orders"
         description="All wholesale sales. Credit orders are money you have to collect."
-        breadcrumb={["Dashboard", "Orders"]}
       />
 
       <div className="flex flex-col gap-4 px-4 lg:px-6">

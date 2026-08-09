@@ -86,7 +86,6 @@ export default function PaymentsPage() {
       <PageHeader
         title="Payments"
         description="Order payments received and payments collected later."
-        breadcrumb={["Dashboard", "Payments"]}
         actions={
           <Button onClick={() => setPaymentOpen(true)}>
             <Add />

@@ -20,15 +20,18 @@ export type NavItem = {
 export function NavMain({ items }: { items: NavItem[] }) {
   const pathname = usePathname();
 
+  const activeUrl = items
+    .filter(
+      (item) => pathname === item.url || pathname.startsWith(`${item.url}/`)
+    )
+    .sort((a, b) => b.url.length - a.url.length)[0]?.url;
+
   return (
     <SidebarGroup>
       <SidebarGroupContent className="flex flex-col gap-2">
         <SidebarMenu>
           {items.map((item) => {
-            const isActive =
-              item.url === "/dashboard"
-                ? pathname === "/dashboard"
-                : pathname.startsWith(item.url);
+            const isActive = item.url === activeUrl;
             return (
               <SidebarMenuItem key={item.title}>
                 <SidebarMenuButton

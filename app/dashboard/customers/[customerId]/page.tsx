@@ -37,7 +37,7 @@ export default function CustomerDetailPage({
   if (!customer) {
     return (
       <div className="flex flex-col gap-6">
-        <PageHeader title="Customer not found" breadcrumb={["Dashboard", "Customers"]} />
+        <PageHeader title="Customer not found" back />
         <p className="px-4 text-sm text-muted-foreground lg:px-6">
           This customer no longer exists.
         </p>
@@ -56,7 +56,7 @@ export default function CustomerDetailPage({
       <PageHeader
         title={customer.name}
         description={`${customer.shopName ?? "Wholesale customer"} · ${customer.phone}`}
-        breadcrumb={["Dashboard", "Customers", customer.name]}
+        back
         actions={
           <Button onClick={() => setPaymentOpen(true)}>
             <Add />

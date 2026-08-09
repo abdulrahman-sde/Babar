@@ -186,7 +186,6 @@ export default function NewOrderPage() {
       <PageHeader
         title="New Order (POS)"
         description="Build a cart, pick a wholesale customer and take full or partial payment."
-        breadcrumb={["Dashboard", "Orders", "New Order"]}
       />
 
       <div className="grid grid-cols-1 gap-4 px-4 lg:grid-cols-[1fr_380px] lg:px-6">

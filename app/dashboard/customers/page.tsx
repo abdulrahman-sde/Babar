@@ -70,7 +70,6 @@ export default function CustomersPage() {
       <PageHeader
         title="Customers"
         description="Wholesale customers you sell to."
-        breadcrumb={["Dashboard", "Customers"]}
         actions={
           <Button onClick={() => setCustomerOpen(true)}>
             <Add />
